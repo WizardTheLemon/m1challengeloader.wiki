@@ -1,3 +1,7 @@
+Extensive documentation of possible XML commands and list of usable items  
+https://pastebin.com/raw/D7Mrr5Xn  
+https://magickamods.tllps.com
+
 ## Give all players an item
 ```
 <trigger id="giveStaff" repeat="10">     
@@ -5,9 +9,10 @@
         <assignItem id="staff_heirloom_grandfather_clock"/>
     </then>
 </trigger>
-```
-More details here: https://magickamods.tllps.com/#0567Items
-<br><br>
+``` 
+<br> 
+
+***
 ## Cast magicks on players or have players cast magicks
 ```
 <trigger id="shrinkP1" repeat="5" autorun="true">
@@ -19,18 +24,21 @@ More details here: https://magickamods.tllps.com/#0567Items
         </then>
 </trigger>
 ```
-More details here https://magickamods.tllps.com/#0118Magicks
-<br><br>
-## Cast weather magick
+<br> 
+
+***
+## Cast weather magick or world magick
 ```
-  <trigger id="makeitrain" repeat="60">
+  <trigger id="weather" repeat="60">
     <then>
         <Magick position="0,0,0" magicktype="Rain" delay="0"/>
     </then>
   </trigger>
 ```
-More details here https://magickamods.tllps.com/#0118Magicks
-<br><br>
+Instead of rain you can also write: `blizzard, thunders, nullify, sdeath, corporealize, timewarp`   
+<br> 
+
+***
 ## Boost an enemy unit
 ```
 <trigger id="boostmonster1" repeat="5" autorun="true">
@@ -51,8 +59,10 @@ Whenever you want a monster to be boosted like this, assign it the id "monster" 
     <spawn type="orc_regular" nr="1" id="monster1"/>
 </waveActions>
 ```
-Only one monster with the id can exist at the same time. To have multiple enhanced monsters, you need to create addition triggers (boostmonster2, boostmonster3, etc) and assign the appropriate id to the spawned monster (monster2, monster3, etc).
-<br><br>
+Only one monster with the id can exist at the same time. To have multiple enhanced monsters, you need to create addition triggers (boostmonster2, boostmonster3, etc) and assign the appropriate id to the spawned monster (monster2, monster3, etc).   
+<br> 
+
+***
 ## Disable/enable cast types
 ```
 <disableCastType type="force / area / self / weapon"/>
